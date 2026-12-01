@@ -260,10 +260,10 @@
     <!-- Cigarettes -->
     <div class="menu-cat">
       <div class="cat-title">🚬 Cigarettes</div>
-      <div class="menu-item"><div class="item-name">Sikhar Ice</div><div class="item-price">Rs. 20</div></div>
-      <div class="menu-item"><div class="item-name">Surya Red</div><div class="item-price">Rs. 25</div></div>
-      <div class="menu-item"><div class="item-name">Surya Light</div><div class="item-price">Rs. 25</div></div>
-      <div class="menu-item"><div class="item-name">Surya Fusion</div><div class="item-price">Rs. 25</div></div>
+      <div class="menu-item"><div class="item-name">Sikhar Ice</div><div class="item-price">Rs. 25</div></div>
+      <div class="menu-item"><div class="item-name">Surya Red</div><div class="item-price">Rs. 30</div></div>
+      <div class="menu-item"><div class="item-name">Surya Light</div><div class="item-price">Rs. 30</div></div>
+      <div class="menu-item"><div class="item-name">Surya Fusion</div><div class="item-price">Rs. 30</div></div>
     </div>
 
   </div>
@@ -294,7 +294,7 @@
       <h4>BowlUp Cafe</h4>
       <p>Your neighborhood fire kitchen</p>
       <div class="info-pills">
-        <span class="pill">🕐 8AM–5PM</span>
+        <span class="pill">🕐 7AM–5PM</span>
         <span class="pill" style="color:var(--fire);border-color:var(--fire);">❌ Closed Saturdays</span>
         <span class="pill">🪑 Dine In</span>
         <span class="pill">📦 Takeaway</span>
@@ -339,7 +339,7 @@
         <div class="contact-icon">🕐</div>
         <div>
           <h4>Hours</h4>
-          <p>Mon–Fri & Sun: 8:00 AM – 5:00 PM<br/><span style="color:var(--fire);font-weight:700;">Closed on Saturdays</span></p>
+          <p>Mon–Fri & Sun: 7:00 AM – 5:00 PM<br/><span style="color:var(--fire);font-weight:700;">Closed on Saturdays</span></p>
         </div>
       </div>
       <div class="contact-item">
@@ -411,9 +411,9 @@ function status(){
   const g=t=>p.find(x=>x.type===t).value, d=g('weekday'), m=+g('hour')*60+ +g('minute');
   let t,on=false;
   if(d==='Sat')t='Closed today (Saturday). Opens Sunday 8 AM';
-  else if(m<480)t='Closed now. Opens at 8 AM';
+  else if(m<480)t='Closed now. Opens at 7 AM';
   else if(m<1020){on=true;t='Open now, closes at 5 PM';}
-  else t=d==='Fri'?'Closed now. Opens Sunday 8 AM':'Closed now. Opens tomorrow 8 AM';
+  else t=d==='Fri'?'Closed now. Opens Sunday 8 AM':'Closed now. Opens tomorrow 7 AM';
   const el=$('#status');el.textContent=(on?'🟢 ':'🔴 ')+t;el.className='status '+(on?'on':'off');
 }
 status();setInterval(status,60000);
